@@ -4,7 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projects - Vipin</title>
+
     <link rel="stylesheet" href="style.css" />
+
     <style>
       @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
@@ -21,12 +23,11 @@
       body {
         min-height: 100vh;
         padding: 50px 7%;
-
         color: #fff;
         font-family: "Poppins", sans-serif;
 
         background:
-          linear-gradient(rgba(4, 4, 20, 0.92), rgba(4, 4, 20, 0.96)),
+          linear-gradient(rgba(4, 4, 20, 0.9), rgba(4, 4, 20, 0.94)),
           repeating-linear-gradient(
             90deg,
             rgba(255, 255, 255, 0.025) 0px,
@@ -51,12 +52,9 @@
 
       body::before {
         content: "";
-
         position: fixed;
-
         width: 450px;
         height: 450px;
-
         top: -180px;
         left: -150px;
 
@@ -67,20 +65,16 @@
         );
 
         filter: blur(35px);
-
         animation: glowOne 9s ease-in-out infinite alternate;
-
-        z-index: -1;
+        z-index: 0;
+        pointer-events: none;
       }
 
       body::after {
         content: "";
-
         position: fixed;
-
         width: 450px;
         height: 450px;
-
         right: -180px;
         bottom: -180px;
 
@@ -91,19 +85,82 @@
         );
 
         filter: blur(35px);
-
         animation: glowTwo 10s ease-in-out infinite alternate;
+        z-index: 0;
+        pointer-events: none;
+      }
 
-        z-index: -1;
+      /* ================= ANIMATED STARS ================= */
+
+      .stars,
+      .stars2,
+      .stars3 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        background-repeat: repeat;
+        z-index: 0;
+      }
+
+      .stars {
+        background-image:
+          radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+          radial-gradient(2px 2px at 100px 150px, #c084fc, transparent),
+          radial-gradient(1px 1px at 200px 80px, #fff, transparent),
+          radial-gradient(2px 2px at 300px 200px, #818cf8, transparent),
+          radial-gradient(1px 1px at 400px 50px, #fff, transparent),
+          radial-gradient(2px 2px at 500px 250px, #c084fc, transparent);
+
+        background-size: 550px 300px;
+        animation:
+          starsMove 60s linear infinite,
+          twinkle 3s ease-in-out infinite alternate;
+      }
+
+      .stars2 {
+        background-image:
+          radial-gradient(2px 2px at 50px 100px, #fff, transparent),
+          radial-gradient(1px 1px at 150px 250px, #818cf8, transparent),
+          radial-gradient(2px 2px at 250px 50px, #fff, transparent),
+          radial-gradient(1px 1px at 350px 180px, #c084fc, transparent);
+
+        background-size: 450px 350px;
+        animation:
+          starsMove 100s linear infinite,
+          twinkle 4s ease-in-out infinite alternate;
+        opacity: 0.6;
+      }
+
+      .stars3 {
+        background-image:
+          radial-gradient(1px 1px at 80px 80px, #fff, transparent),
+          radial-gradient(2px 2px at 180px 180px, #a78bfa, transparent),
+          radial-gradient(1px 1px at 280px 100px, #fff, transparent);
+
+        background-size: 350px 250px;
+        animation:
+          starsMove 140s linear infinite,
+          twinkle 5s ease-in-out infinite alternate;
+        opacity: 0.4;
+      }
+
+      /* Keep content above background */
+
+      h1,
+      .project-item,
+      .back-home {
+        position: relative;
+        z-index: 1;
       }
 
       /* ================= HEADING ================= */
 
       h1 {
         width: fit-content;
-
         margin: 10px auto 60px;
-
         font-size: 3.2rem;
         font-weight: 700;
 
@@ -112,40 +169,28 @@
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
 
-        position: relative;
-
         animation: fadeDown 0.8s ease;
       }
 
       h1::after {
         content: "";
-
         position: absolute;
-
         left: 50%;
         bottom: -15px;
-
         width: 75px;
         height: 4px;
-
         transform: translateX(-50%);
-
         border-radius: 20px;
 
         background: linear-gradient(90deg, #a855f7, #6366f1);
-
         box-shadow: 0 0 18px rgba(139, 92, 246, 0.7);
       }
 
-      /* ================= PROJECT CARD ================= */
+      /* ================= PROJECT CARDS ================= */
 
       .project-item {
-        position: relative;
-
         max-width: 900px;
-
         margin: 0 auto 30px;
-
         padding: 30px 35px;
 
         background: linear-gradient(
@@ -155,11 +200,9 @@
         );
 
         border: 1px solid rgba(167, 139, 250, 0.18);
-
         border-radius: 20px;
 
         backdrop-filter: blur(18px);
-
         -webkit-backdrop-filter: blur(18px);
 
         box-shadow:
@@ -167,22 +210,15 @@
           inset 0 1px 0 rgba(255, 255, 255, 0.05);
 
         overflow: hidden;
-
         animation: fadeUp 0.8s ease both;
-
         transition: 0.4s ease;
       }
 
-      /* Neon top line */
-
       .project-item::before {
         content: "";
-
         position: absolute;
-
         top: 0;
         left: 8%;
-
         width: 84%;
         height: 2px;
 
@@ -198,28 +234,19 @@
         box-shadow: 0 0 15px rgba(139, 92, 246, 0.6);
       }
 
-      /* Developer symbol */
-
       .project-item::after {
         content: "</>";
-
         position: absolute;
-
         right: 25px;
         top: 18px;
-
         color: rgba(167, 139, 250, 0.13);
-
         font-family: monospace;
-
         font-size: 22px;
+        pointer-events: none;
       }
-
-      /* Hover */
 
       .project-item:hover {
         transform: translateY(-9px);
-
         border-color: rgba(167, 139, 250, 0.45);
 
         box-shadow:
@@ -227,23 +254,18 @@
           0 0 30px rgba(124, 58, 237, 0.12);
       }
 
-      /* ================= TITLE ================= */
+      /* ================= PROJECT TITLE ================= */
 
       .project-item h2 {
         margin-bottom: 15px;
-
         color: #ffffff;
-
         font-size: 1.45rem;
-
         font-weight: 600;
-
         transition: 0.3s ease;
       }
 
       .project-item:hover h2 {
         color: #c084fc;
-
         transform: translateX(5px);
       }
 
@@ -251,11 +273,8 @@
 
       .project-item p {
         color: #bfc0d1;
-
         font-size: 0.95rem;
-
         line-height: 1.8;
-
         margin-bottom: 22px;
       }
 
@@ -263,51 +282,206 @@
 
       .project-item a {
         display: inline-flex;
-
         align-items: center;
-
         gap: 8px;
-
         padding: 9px 20px;
 
         color: #ffffff;
-
         text-decoration: none;
-
         font-size: 13px;
-
         font-weight: 500;
 
         background: linear-gradient(135deg, #7c3aed, #4f46e5);
-
         border: 1px solid rgba(255, 255, 255, 0.12);
-
         border-radius: 25px;
 
         box-shadow: 0 7px 20px rgba(79, 70, 229, 0.25);
-
         transition: 0.3s ease;
       }
 
       .project-item a::before {
         content: "↗";
-
         font-size: 15px;
       }
 
       .project-item a:hover {
         text-decoration: underline;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 25px rgba(79, 70, 229, 0.4);
+      }
+
+      /* ================= BACK TO HOME ================= */
+
+      .back-home {
+        display: flex;
+        justify-content: center;
+        margin: 45px auto 20px;
+      }
+
+      .back-home a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 12px 30px;
+
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+
+        background: linear-gradient(135deg, #7c3aed, #4f46e5);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 30px;
+
+        box-shadow: 0 7px 25px rgba(79, 70, 229, 0.3);
+        transition: 0.3s ease;
+      }
+
+      .back-home a:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 30px rgba(124, 58, 237, 0.5);
+      }
+
+      /* ================= ANIMATIONS ================= */
+
+      @keyframes fadeDown {
+        from {
+          opacity: 0;
+          transform: translateY(-25px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(25px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes glowOne {
+        from {
+          transform: translate(0, 0);
+        }
+        to {
+          transform: translate(50px, 40px);
+        }
+      }
+
+      @keyframes glowTwo {
+        from {
+          transform: translate(0, 0);
+        }
+        to {
+          transform: translate(-40px, -50px);
+        }
+      }
+
+      @keyframes starsMove {
+        from {
+          transform: translateY(0);
+        }
+        to {
+          transform: translateY(-300px);
+        }
+      }
+
+      @keyframes twinkle {
+        from {
+          opacity: 0.35;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      /* ================= RESPONSIVE DESIGN ================= */
+
+      @media (max-width: 768px) {
+        body {
+          padding: 35px 5%;
+        }
+
+        h1 {
+          font-size: 2.4rem;
+          margin-bottom: 50px;
+        }
+
+        .project-item {
+          padding: 25px 22px;
+        }
+
+        .project-item h2 {
+          font-size: 1.15rem;
+        }
+
+        .project-item p {
+          font-size: 0.88rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        body {
+          padding: 30px 4%;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .project-item {
+          padding: 22px 18px;
+          border-radius: 15px;
+        }
+
+        .project-item h2 {
+          font-size: 1.05rem;
+        }
+
+        .project-item p {
+          font-size: 0.84rem;
+        }
+      }
+
+      /* Reduce animations for accessibility */
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+        }
       }
     </style>
   </head>
+
   <body>
+    <!-- ANIMATED STAR BACKGROUND -->
+
     <div class="stars"></div>
     <div class="stars stars2"></div>
     <div class="stars stars3"></div>
+
+    <!-- PAGE HEADING -->
+
     <h1>My Projects</h1>
+
+    <!-- PROJECT 1 -->
 
     <div class="project-item">
       <h2>1. HireSense – Job Portal (Java Full Stack + AI)</h2>
+
       <p>
         A full-stack job portal developed using Java, Java EE (Servlets & JSP),
         MySQL, HTML, CSS, JavaScript, and Bootstrap. It allows job seekers and
@@ -315,40 +489,72 @@
         project also includes AI-based resume screening and intelligent job
         recommendation features to improve candidate-job matching.
       </p>
+
       <a
         href="https://github.com/vipinpatel123/HIRESENSE-AN-AI-POWERED-JOB-PORTAL"
         target="_blank"
+        rel="noopener noreferrer"
         >GitHub</a
       >
     </div>
+
+    <!-- PROJECT 2 -->
 
     <div class="project-item">
       <h2>2. Portfolio Website</h2>
+
       <p>A responsive portfolio website using HTML, CSS & JS.</p>
-      <a href="https://github.com/vipinpatel123/portfolio" target="_blank"
+
+      <a
+        href="https://github.com/vipinpatel123/portfolio"
+        target="_blank"
+        rel="noopener noreferrer"
         >GitHub</a
       >
     </div>
 
+    <!-- PROJECT 3 -->
+
     <div class="project-item">
       <h2>3. Weather App</h2>
+
       <p>
-        Weather App with the help of HTML, CSS ,JavaScript,Ajax(It responsive
-        web application that displays real time weather information for any city
-        using OpenWeatherMap API.)
+        Weather App developed using HTML, CSS, JavaScript, and AJAX. It is a
+        responsive web application that displays real-time weather information
+        for any city using the OpenWeatherMap API.
       </p>
-      <a href="https://github.com/vipinpatel123/Weather-App">GitHub</a>
+
+      <a
+        href="https://github.com/vipinpatel123/Weather-App"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
     </div>
+
+    <!-- PROJECT 4 -->
 
     <div class="project-item">
       <h2>4. Employee Management App</h2>
+
       <p>
-        Employee Management App with the help of Core java (It is a mini desktop
-        base application to manage employee records including add, update,
-        delete, and view functionalities.)
+        Employee Management App developed using Core Java. It is a mini
+        desktop-based application to manage employee records, including add,
+        update, delete, and view functionalities.
       </p>
-      <a href="https://github.com/vipinpatel123/Managementapp">GitHub</a>
+
+      <a
+        href="https://github.com/vipinpatel123/Managementapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
     </div>
-    <a href="index.html">Back to Home</a>
+
+    <!-- BACK TO HOME BUTTON -->
+
+    <div class="back-home">
+      <a href="index.html">← Back to Home</a>
+    </div>
   </body>
 </html>
