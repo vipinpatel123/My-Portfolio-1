@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About Vipin | Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+<<<<<<< HEAD
+      /* =====================================================
+       RESET
+    ===================================================== */
+
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+<<<<<<< HEAD
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-height: 100vh;
+        padding: 50px 7%;
+
+        color: #fff;
+        font-family: "Poppins", sans-serif;
+
+        background:
+          linear-gradient(rgba(4, 4, 20, 0.92), rgba(4, 4, 20, 0.96)),
+          repeating-linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 0px,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px,
+            transparent 70px
+          ),
+          repeating-linear-gradient(
+            0deg,
+            rgba(255, 255, 255, 0.025) 0px,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px,
+            transparent 70px
+          ),
+          #05051b;
+
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      /* ================= BACKGROUND GLOW ================= */
+
+      body::before {
+        content: "";
+
+        position: fixed;
+
+        width: 450px;
+        height: 450px;
+
+        top: -180px;
+        left: -150px;
+
+        background: radial-gradient(
+          circle,
+          rgba(124, 58, 237, 0.42),
+          transparent 65%
+        );
+
+        filter: blur(35px);
+
+        animation: glowOne 9s ease-in-out infinite alternate;
+=======
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-height: 100vh;
+        padding: 40px 20px;
+
+        background:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(156, 39, 255, 0.16),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(67, 56, 202, 0.15),
+            transparent 30%
+          ),
+          #000021;
+
+        color: white;
+        font-family: "Kalam", cursive;
+
+        overflow-x: hidden;
+      }
+
+      /* Background Glow */
+
+      body::before {
+        content: "";
+        position: fixed;
+
+        width: 300px;
+        height: 300px;
+
+        top: -120px;
+        left: -100px;
+
+        background: #9c27ff;
+        filter: blur(150px);
+
+        opacity: 0.18;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        z-index: -1;
+      }
+
+      body::after {
+        content: "";
+<<<<<<< HEAD
+
+        position: fixed;
+
+        width: 450px;
+        height: 450px;
+
+        right: -180px;
+        bottom: -180px;
+
+        background: radial-gradient(
+          circle,
+          rgba(37, 99, 235, 0.32),
+          transparent 65%
+        );
+
+        filter: blur(35px);
+
+        animation: glowTwo 10s ease-in-out infinite alternate;
+=======
+        position: fixed;
+
+        width: 300px;
+        height: 300px;
+
+        bottom: -120px;
+        right: -100px;
+
+        background: #4f46e5;
+        filter: blur(150px);
+
+        opacity: 0.18;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        z-index: -1;
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       ⭐ STARS
+    ===================================================== */
+
+      .stars,
+      .stars2,
+      .stars3 {
+        position: fixed;
+
+        top: 0;
+        left: 0;
+
+        width: 2px;
+        height: 2px;
+
+        background: white;
+
+        border-radius: 50%;
+
+        opacity: 0.5;
+
+        z-index: 0;
+
+        pointer-events: none;
+
+        box-shadow:
+          80px 120px white,
+          180px 50px white,
+          280px 180px white,
+          390px 90px white,
+          500px 230px white,
+          620px 130px white,
+          750px 70px white,
+          850px 250px white,
+          1000px 150px white,
+          1150px 80px white,
+          1300px 220px white,
+          1450px 100px white,
+          200px 500px white,
+          450px 600px white,
+          700px 450px white,
+          950px 650px white,
+          1200px 500px white,
+          1400px 700px white;
+
+        animation: starMove 20s linear infinite;
+      }
+
+      .stars2 {
+        width: 2px;
+        height: 2px;
+
+        opacity: 0.35;
+
+        animation-duration: 35s;
+      }
+
+      .stars3 {
+        width: 3px;
+        height: 3px;
+
+        opacity: 0.3;
+
+        animation: twinkle 3s ease-in-out infinite alternate;
+      }
+
+      @keyframes starMove {
+        from {
+          transform: translateY(0);
+        }
+
+        to {
+          transform: translateY(100px);
+        }
+      }
+
+      @keyframes twinkle {
+        from {
+          opacity: 0.15;
+
+          transform: scale(0.7);
+        }
+
+        to {
+          opacity: 0.85;
+
+          transform: scale(1.3);
+        }
+      }
+
+      /* =====================================================
+       PAGE CONTENT
+    ===================================================== */
+
+      body > *:not(.stars):not(.stars2):not(.stars3) {
+        position: relative;
+
+        z-index: 2;
+      }
+
+      /* =====================================================
+       TOP BADGE
+    ===================================================== */
+
+      .top-badge {
+        width: fit-content;
+
+        margin: 0 auto 18px;
+
+        padding: 7px 18px;
+
+        border-radius: 30px;
+
+        font-family: "Poppins", sans-serif;
+
+        font-size: 12px;
+
+        font-weight: 600;
+
+        letter-spacing: 1.5px;
+
+        text-transform: uppercase;
+
+        color: #d9c7ff;
+
+        background: rgba(156, 39, 255, 0.09);
+
+        border: 1px solid rgba(183, 122, 255, 0.28);
+
+        box-shadow: 0 0 20px rgba(156, 39, 255, 0.08);
+
+        animation: fadeDown 0.7s ease;
+      }
+
+      /* =====================================================
+       HEADING
+    ===================================================== */
+
+      h1 {
+        width: fit-content;
+
+        margin: 0 auto 65px;
+
+        font-family: "Poppins", sans-serif;
+
+        font-size: 3.4rem;
+
+        font-weight: 700;
+
+        letter-spacing: -1px;
+
+        background: linear-gradient(90deg, #ffffff, #d8b4fe, #8b5cf6, #ffffff);
+
+        background-size: 250% auto;
+
+        -webkit-background-clip: text;
+
+=======
+      /* Heading */
+
+      h1 {
+        width: fit-content;
+        margin: 20px auto 55px;
+
+        font-size: 3.2rem;
+        font-weight: 700;
+
+        background: linear-gradient(90deg, #ffffff, #b77aff, #6c63ff);
+
+        -webkit-background-clip: text;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        -webkit-text-fill-color: transparent;
+
+        position: relative;
+
+<<<<<<< HEAD
+        animation:
+          fadeDown 0.8s ease,
+          gradientMove 5s linear infinite;
+      }
+
+      /* Heading Line */
+
+      h1::after {
+        content: "";
+
+        position: absolute;
+
+        left: 50%;
+
+        bottom: -17px;
+
+        width: 75px;
+
+        height: 4px;
+
+        transform: translateX(-50%);
+
+        border-radius: 20px;
+
+        background: linear-gradient(90deg, #9c27ff, #6c63ff);
+
+        box-shadow: 0 0 18px rgba(156, 39, 255, 0.65);
+      }
+
+      @keyframes gradientMove {
+        0% {
+          background-position: 0% center;
+        }
+
+        100% {
+          background-position: 250% center;
+        }
+      }
+
+      /* =====================================================
+       ABOUT CARD
+    ===================================================== */
+
+      .about-wrapper {
+        max-width: 950px;
+
+        margin: auto;
+
+        position: relative;
+      }
+
+      /* Animated Border */
+
+      .about-wrapper::before {
+        content: "";
+
+        position: absolute;
+
+        inset: -1px;
+
+        border-radius: 27px;
+
+        background: linear-gradient(
+          120deg,
+          rgba(156, 39, 255, 0.6),
+          transparent 30%,
+          transparent 70%,
+          rgba(99, 102, 241, 0.55)
+        );
+
+        z-index: -1;
+
+        opacity: 0.7;
+      }
+
+      .about-content {
+        padding: 48px 52px;
+
+        border-radius: 25px;
+
+        background: linear-gradient(
+          145deg,
+          rgba(25, 22, 67, 0.88),
+          rgba(8, 8, 35, 0.92)
+        );
+
+        border: 1px solid rgba(255, 255, 255, 0.09);
+
+        backdrop-filter: blur(18px);
+
+        -webkit-backdrop-filter: blur(18px);
+
+        box-shadow:
+          0 25px 70px rgba(0, 0, 0, 0.45),
+          inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+        animation: fadeUp 0.9s ease;
+
+        transition:
+          transform 0.4s ease,
+          box-shadow 0.4s ease,
+          border-color 0.4s ease;
+      }
+
+      .about-content:hover {
+        transform: translateY(-7px);
+
+        border-color: rgba(183, 122, 255, 0.32);
+
+        box-shadow:
+          0 30px 80px rgba(0, 0, 0, 0.5),
+          0 0 35px rgba(156, 39, 255, 0.09);
+      }
+
+      /* =====================================================
+       INTRO LINE
+    ===================================================== */
+
+      .intro-line {
+        display: flex;
+
+        align-items: center;
+
+        gap: 12px;
+
+        margin-bottom: 30px;
+
+        color: #b77aff;
+
+        font-size: 14px;
+
+        font-weight: 600;
+
+        letter-spacing: 1px;
+
+        text-transform: uppercase;
+      }
+
+      .intro-line span {
+        width: 35px;
+
+        height: 2px;
+
+        background: linear-gradient(90deg, #9c27ff, #6c63ff);
+
+        border-radius: 10px;
+
+        box-shadow: 0 0 10px rgba(156, 39, 255, 0.5);
+      }
+
+      /* =====================================================
+       PARAGRAPHS
+    ===================================================== */
+
+      .about-content p {
+        position: relative;
+
+        padding-left: 18px;
+
+        margin-bottom: 25px;
+
+        color: #cfcfe0;
+
+        font-family: "Poppins", sans-serif;
+
+        font-size: 1.05rem;
+
+        font-weight: 400;
+
+        line-height: 1.9;
+
+        transition:
+          color 0.3s ease,
+          transform 0.3s ease;
+      }
+
+      /* Small line on paragraph */
+
+      .about-content p::before {
+=======
+        animation: fadeDown 0.8s ease;
+      }
+
+      /* Heading Underline */
+
+      h1::after {
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        content: "";
+
+        position: absolute;
+
+<<<<<<< HEAD
+        left: 0;
+
+        top: 9px;
+
+        width: 3px;
+
+        height: 65%;
+
+        min-height: 25px;
+
+        border-radius: 10px;
+
+        background: linear-gradient(180deg, #b77aff, #6c63ff);
+
+        opacity: 0.7;
+      }
+
+      .about-content p:hover {
+        color: #ffffff;
+=======
+        left: 50%;
+        bottom: -15px;
+
+        width: 65px;
+        height: 4px;
+
+        transform: translateX(-50%);
+
+        border-radius: 10px;
+
+        background: linear-gradient(90deg, #9c27ff, #6c63ff);
+
+        box-shadow: 0 0 15px rgba(156, 39, 255, 0.5);
+      }
+     .about-content {
+        max-width: 850px;
+
+        margin: auto;
+
+        padding: 40px 45px;
+
+        font-size: 1.25rem;
+
+        line-height: 1.8;
+
+        background: rgba(255, 255, 255, 0.055);
+
+        border: 1px solid rgba(255, 255, 255, 0.12);
+
+        border-radius: 22px;
+
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+
+        animation: fadeUp 0.9s ease;
+
+        transition: 0.4s ease;
+      }
+
+      .about-content:hover {
+        transform: translateY(-5px);
+
+        border-color: rgba(166, 107, 234, 0.45);
+
+        box-shadow: 0 20px 60px rgba(156, 39, 255, 0.15);
+      }
+
+      /* Paragraph */
+
+      .about-content p {
+        color: #d5d5e3;
+
+        margin-bottom: 22px;
+
+        transition: 0.3s ease;
+      }
+
+      .about-content p:hover {
+        color: white;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        transform: translateX(5px);
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       NAME HIGHLIGHT
+    ===================================================== */
+
+      .highlight {
+        color: #c084fc;
+
+        font-weight: 600;
+
+        text-shadow: 0 0 14px rgba(192, 132, 252, 0.25);
+      }
+
+      /* =====================================================
+       QUOTE
+    ===================================================== */
+
+      .quote {
+        margin-top: 35px;
+
+        padding: 20px 24px;
+
+        border-radius: 15px;
+
+        background: linear-gradient(
+          135deg,
+          rgba(156, 39, 255, 0.1),
+          rgba(99, 102, 241, 0.07)
+        );
+
+        border: 1px solid rgba(183, 122, 255, 0.18);
+
+        color: #e7ddf7 !important;
+
+        font-family: "Kalam", cursive !important;
+
+        font-size: 1.35rem !important;
+
+        line-height: 1.7 !important;
+
+        text-align: center;
+
+        box-shadow: inset 0 0 25px rgba(156, 39, 255, 0.04);
+      }
+
+      .quote::before {
+        display: none;
+      }
+
+      /* =====================================================
+       BUTTON
+    ===================================================== */
+
+      .button-area {
+        text-align: center;
+
+        margin-top: 35px;
+      }
+
+      .home-btn {
+        display: inline-flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 9px;
+
+        padding: 12px 28px;
+=======
+      /* Name */
+
+      .about-content strong {
+        color: #b77aff;
+
+        font-size: 1.4rem;
+
+        text-shadow: 0 0 12px rgba(183, 122, 255, 0.3);
+      }
+
+      /* Back Home Button */
+
+      .about-content a {
+        display: inline-block;
+
+        margin-top: 15px;
+
+        padding: 11px 25px;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        color: white;
+
+        text-decoration: none;
+
+<<<<<<< HEAD
+        font-family: "Poppins", sans-serif;
+
+        font-size: 14px;
+
+        font-weight: 600;
+
+        letter-spacing: 0.3px;
+
+        border-radius: 30px;
+
+        background: linear-gradient(135deg, #6c63ff, #9c27ff);
+
+        box-shadow: 0 10px 25px rgba(108, 99, 255, 0.25);
+=======
+        font-size: 1rem;
+
+        border-radius: 25px;
+
+        background: linear-gradient(135deg, #6c63ff, #9c27ff);
+
+        box-shadow: 0 8px 20px rgba(108, 99, 255, 0.25);
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        transition: all 0.3s ease;
+      }
+
+<<<<<<< HEAD
+      .home-btn:hover {
+        color: white;
+
+        transform: translateY(-4px);
+
+        background: linear-gradient(135deg, #9c27ff, #6c63ff);
+
+        box-shadow: 0 15px 35px rgba(156, 39, 255, 0.42);
+      }
+
+      .arrow {
+        transition: transform 0.3s ease;
+      }
+
+      .home-btn:hover .arrow {
+        transform: translateX(5px);
+      }
+
+      /* =====================================================
+       FOOTER TEXT
+    ===================================================== */
+
+      .page-footer {
+        margin-top: 35px;
+
+        text-align: center;
+
+        color: #777790;
+
+        font-size: 12px;
+
+        letter-spacing: 0.4px;
+      }
+
+      /* =====================================================
+       ANIMATIONS
+    ===================================================== */
+=======
+      .about-content a:hover {
+        transform: translateY(-4px);
+
+        box-shadow: 0 12px 30px rgba(156, 39, 255, 0.45);
+
+        background: linear-gradient(135deg, #9c27ff, #6c63ff);
+      }
+
+      /* Animations */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateY(35px);
+        }
+
+        to {
+          opacity: 1;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeDown {
+        from {
+          opacity: 0;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateY(-25px);
+        }
+
+        to {
+          opacity: 1;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateY(0);
+        }
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       TABLET
+    ===================================================== */
+
+      @media (max-width: 768px) {
+        body {
+          padding: 35px 18px;
+        }
+
+        h1 {
+          font-size: 2.7rem;
+
+          margin-bottom: 55px;
+        }
+
+        .about-content {
+          padding: 35px 30px;
+        }
+
+        .about-content p {
+          font-size: 0.98rem;
+
+          line-height: 1.8;
+        }
+
+        .quote {
+          font-size: 1.2rem !important;
+        }
+      }
+
+      /* =====================================================
+       MOBILE
+    ===================================================== */
+
+      @media (max-width: 480px) {
+        body {
+          padding: 28px 14px;
+        }
+
+        .top-badge {
+          font-size: 10px;
+
+          padding: 6px 14px;
+        }
+
+        h1 {
+          font-size: 2.2rem;
+
+          letter-spacing: -0.5px;
+        }
+
+        .about-content {
+          padding: 28px 22px;
+
+          border-radius: 20px;
+        }
+
+        .intro-line {
+          font-size: 11px;
+
+          margin-bottom: 24px;
+        }
+
+        .about-content p {
+          padding-left: 14px;
+
+          font-size: 0.92rem;
+
+          line-height: 1.75;
+
+          margin-bottom: 22px;
+        }
+
+        .quote {
+          padding: 17px 15px;
+
+          font-size: 1.1rem !important;
+        }
+
+        .home-btn {
+          width: 100%;
+        }
+      }
+
+      /* =====================================================
+       REDUCE ANIMATION FOR USERS WHO PREFER IT
+    ===================================================== */
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+
+          animation-iteration-count: 1 !important;
+
+          scroll-behavior: auto !important;
+=======
+      /* Tablet */
+
+      @media (max-width: 768px) {
+        body {
+          padding: 30px 18px;
+        }
+
+        h1 {
+          font-size: 2.6rem;
+          margin-bottom: 45px;
+        }
+
+        .about-content {
+          padding: 30px 25px;
+
+          font-size: 1.15rem;
+
+          line-height: 1.7;
+        }
+      }
+
+      /* Mobile */
+
+      @media (max-width: 480px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+
+        .about-content {
+          padding: 25px 20px;
+
+          font-size: 1.05rem;
+        }
+
+        .about-content strong {
+          font-size: 1.2rem;
+        }
+
+        .about-content a {
+          width: 100%;
+
+          text-align: center;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- =====================================================
+       ⭐ STAR BACKGROUND
+  ===================================================== -->
+
+    <div class="stars"></div>
+
+    <div class="stars stars2"></div>
+
+    <div class="stars stars3"></div>
+
+    <!-- =====================================================
+       PAGE HEADER
+  ===================================================== -->
+
+    <div class="top-badge">Developer Portfolio</div>
+
+    <h1>About Me</h1>
+<<<<<<< HEAD
+
+    <!-- =====================================================
+       ABOUT SECTION
+  ===================================================== -->
+
+    <div class="about-wrapper">
+      <div class="about-content">
+        <div class="intro-line">
+          <span></span>
+
+          Get to know me
+        </div>
+
+        <!-- Paragraph 1 -->
+
+        <p>
+          Hi, I'm
+          <strong class="highlight"> Vipin Patel </strong>, a passionate Java
+          Full Stack Developer and a B.Tech Computer Science & Engineering
+          graduate from Samrat Ashok Technological Institute, Vidisha. I have a
+          strong interest in software development and enjoy creating
+          applications that are simple, useful, and easy to use.
+        </p>
+
+        <!-- Paragraph 2 -->
+
+        <p>
+          My technical journey is mainly focused on Java, Java EE, Spring,
+          Spring Boot, MySQL, HTML, CSS, JavaScript, and Bootstrap. I also have
+          a strong foundation in Data Structures & Algorithms, Object-Oriented
+          Programming, DBMS, and Operating Systems. I enjoy working on both
+          frontend and backend development and understanding how different parts
+          of an application work together.
+        </p>
+
+        <!-- Paragraph 3 -->
+
+        <p>
+          During my learning journey, I have worked on projects such as
+          HireSense, an AI-powered job portal, an Employee Management System,
+          and a Weather Application. These projects helped me gain practical
+          experience in database management, authentication, CRUD operations,
+          API integration, responsive UI development, and full-stack application
+          development.
+        </p>
+
+        <!-- Paragraph 4 -->
+
+        <p>
+          I believe that becoming a good developer is a continuous process of
+          learning, building, debugging, and improving. I enjoy solving
+          problems, exploring new technologies, and turning ideas into working
+          applications. My goal is to start my career as a Software Development
+          Engineer and contribute to building reliable, scalable, and meaningful
+          software solutions.
+        </p>
+
+        <!-- Quote -->
+
+        <p class="quote">
+          "I don't just write code — I build solutions, learn from every
+          challenge, and keep improving." 🚀
+        </p>
+
+        <!-- Button -->
+
+        <div class="button-area">
+          <a href="index.html" class="home-btn">
+            Back to Home
+
+            <span class="arrow"> → </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+
+    <div class="page-footer">
+      © 2026 Vipin Patel • Java Full Stack Developer
+=======
+    <div class="about-content">
+      <p>
+        Hi, I'm Vipin Patel, a passionate Java Full Stack Developer and a B.Tech
+        Computer Science & Engineering graduate from Samrat Ashok Technological
+        Institute, Vidisha. I have a strong interest in software development and
+        enjoy creating applications that are simple, useful, and easy to use.
+      </p>
+
+      <p>
+        My technical journey is mainly focused on Java, Java EE, Spring, Spring
+        Boot, MySQL, HTML, CSS, JavaScript, and Bootstrap. I also have a strong
+        foundation in Data Structures & Algorithms, Object-Oriented Programming,
+        DBMS, and Operating Systems. I enjoy working on both frontend and
+        backend development and understanding how different parts of an
+        application work together.
+      </p>
+      <p>
+        During my learning journey, I have worked on projects such as HireSense,
+        an AI-powered job portal, an Employee Management System, and a Weather
+        Application. These projects helped me gain practical experience in
+        database management, authentication, CRUD operations, API integration,
+        responsive UI development, and full-stack application development.
+      </p>
+      <p>
+        I believe that becoming a good developer is a continuous process of
+        learning, building, debugging, and improving. I enjoy solving problems,
+        exploring new technologies, and turning ideas into working applications.
+        My goal is to start my career as a Software Development Engineer and
+        contribute to building reliable, scalable, and meaningful software
+        solutions.
+      </p>
+      <p>
+        "I don't just write code — I build solutions, learn from every
+        challenge, and keep improving." 🚀
+      </p>
+      <a href="index.html">Back to Home</a>
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+    </div>
+  </body>
+</html>
+

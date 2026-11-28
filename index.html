@@ -1,0 +1,1503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vipin - Developer Portfolio</title>
+
+<<<<<<< HEAD
+    <!-- Google Font -->
+=======
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+<<<<<<< HEAD
+      /* =====================================================
+       BASIC
+    ===================================================== */
+=======
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+<<<<<<< HEAD
+        min-height: 100vh;
+
+        overflow-x: hidden;
+
+        font-family: "Poppins", sans-serif;
+
+        color: white;
+
+        background:
+          radial-gradient(
+            circle at 15% 20%,
+            rgba(124, 58, 237, 0.18),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 85% 80%,
+            rgba(59, 130, 246, 0.14),
+            transparent 30%
+          ),
+          #000021;
+
+        position: relative;
+      }
+
+      /* =====================================================
+       BACKGROUND GLOW
+    ===================================================== */
+
+      body::before {
+        content: "";
+
+        position: fixed;
+
+        width: 300px;
+
+        height: 300px;
+
+        top: -120px;
+
+        left: -100px;
+
+        background: #9c27ff;
+
+        filter: blur(150px);
+
+        opacity: 0.18;
+
+        z-index: -1;
+      }
+
+      body::after {
+        content: "";
+
+        position: fixed;
+
+        width: 300px;
+
+        height: 300px;
+
+        bottom: -120px;
+
+        right: -100px;
+
+        background: #4f46e5;
+
+        filter: blur(150px);
+
+        opacity: 0.18;
+
+        z-index: -1;
+      }
+
+      /* =====================================================
+       ⭐ STAR BACKGROUND
+    ===================================================== */
+
+      .stars,
+      .stars2,
+      .stars3 {
+        position: fixed;
+
+        top: 0;
+
+        left: 0;
+
+        width: 2px;
+
+        height: 2px;
+
+        background: white;
+
+        border-radius: 50%;
+
+        opacity: 0.5;
+
+        z-index: 0;
+
+        pointer-events: none;
+
+        box-shadow:
+          80px 120px white,
+          180px 50px white,
+          280px 180px white,
+          390px 90px white,
+          500px 230px white,
+          620px 130px white,
+          750px 70px white,
+          850px 250px white,
+          1000px 150px white,
+          1150px 80px white,
+          1300px 220px white,
+          1450px 100px white,
+          200px 500px white,
+          450px 600px white,
+          700px 450px white,
+          950px 650px white,
+          1200px 500px white,
+          1400px 700px white;
+
+        animation: starMove 20s linear infinite;
+      }
+
+      /* Second Star Layer */
+
+      .stars2 {
+        width: 2px;
+
+        height: 2px;
+
+        opacity: 0.35;
+
+        animation-duration: 35s;
+      }
+
+      /* Third Star Layer */
+
+      .stars3 {
+        width: 3px;
+
+        height: 3px;
+
+        opacity: 0.3;
+
+        animation: twinkle 3s ease-in-out infinite alternate;
+      }
+
+      /* Star Movement */
+
+      @keyframes starMove {
+        from {
+          transform: translateY(0);
+        }
+
+        to {
+          transform: translateY(100px);
+        }
+      }
+
+      /* Star Twinkle */
+
+      @keyframes twinkle {
+        from {
+          opacity: 0.15;
+
+          transform: scale(0.7);
+        }
+
+        to {
+          opacity: 0.8;
+
+          transform: scale(1.3);
+        }
+      }
+
+      /* Keep Content Above Stars */
+
+      body > *:not(.stars):not(.stars2):not(.stars3) {
+        position: relative;
+
+        z-index: 2;
+      }
+
+      /* =====================================================
+       NAVBAR
+    ===================================================== */
+
+      nav {
+        margin: 15px 3%;
+
+        padding: 10px 25px !important;
+
+        background: rgba(18, 18, 62, 0.82) !important;
+
+        border: 1px solid rgba(255, 255, 255, 0.1);
+
+        border-radius: 18px;
+
+        backdrop-filter: blur(15px);
+
+        -webkit-backdrop-filter: blur(15px);
+
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+
+        transition: 0.3s ease;
+      }
+
+      nav:hover {
+        border-color: rgba(170, 107, 228, 0.4);
+      }
+
+      /* Logo */
+
+      .navbar-brand {
+        font-size: 1.45rem !important;
+
+        font-weight: 700;
+
+        background: linear-gradient(90deg, #a66bea, #6c63ff, #d66efd);
+
+        -webkit-background-clip: text;
+
+        -webkit-text-fill-color: transparent;
+
+        transition: 0.3s ease;
+      }
+
+      .navbar-brand:hover {
+        transform: scale(1.04);
+      }
+
+      /* Navigation */
+=======
+        background:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(124, 58, 237, 0.15),
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(59, 130, 246, 0.12),
+            transparent 30%
+          ),
+          #000021;
+
+        color: white;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      /* ================= NAVBAR ================= */
+
+      nav {
+        margin: 15px 3%;
+        padding: 10px 25px !important;
+
+        background: rgba(18, 18, 62, 0.75) !important;
+
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 18px;
+
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+        transition: 0.3s ease;
+      }
+
+      nav:hover {
+        border-color: rgba(170, 107, 228, 0.35);
+      }
+
+      /* Logo */
+
+      .left {
+        font-size: 1.45rem !important;
+        font-weight: 700;
+
+        background: linear-gradient(90deg, #a66bea, #6c63ff, #d66efd);
+
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+
+        transition: 0.3s ease;
+      }
+
+      .left:hover {
+        transform: scale(1.04);
+      }
+
+      /* Nav Links */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      .navbar-nav {
+        gap: 8px;
+      }
+
+      .nav-link {
+        color: #d9d9e8 !important;
+
+        font-size: 15px;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        font-weight: 500;
+
+        padding: 8px 14px !important;
+
+        border-radius: 10px;
+
+        transition: all 0.3s ease;
+      }
+
+      .nav-link:hover {
+        color: white !important;
+
+        background: rgba(156, 39, 255, 0.15);
+
+        transform: translateY(-2px);
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       HERO SECTION
+    ===================================================== */
+=======
+      /* ================= HERO SECTION ================= */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      .firstSection {
+        min-height: 75vh;
+
+        display: flex;
+
+        justify-content: space-around;
+
+        align-items: center;
+
+        gap: 60px;
+
+        padding: 70px 8%;
+
+        position: relative;
+      }
+
+      /* Hero Text */
+
+      .leftSection {
+        font-size: 2.8rem;
+
+        line-height: 1.4;
+
+        font-weight: 500;
+
+        animation: slideLeft 1s ease;
+      }
+
+      .leftSection::after {
+        content: "";
+<<<<<<< HEAD
+
+        display: block;
+
+        width: 80px;
+
+=======
+        display: block;
+
+        width: 80px;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        height: 4px;
+
+        margin-top: 20px;
+
+        border-radius: 10px;
+
+        background: linear-gradient(90deg, #9c27ff, #6c63ff);
+      }
+
+<<<<<<< HEAD
+      /* Purple Text */
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+      .purple,
+      #element {
+        color: #b77aff;
+
+<<<<<<< HEAD
+        text-shadow: 0 0 15px rgba(183, 122, 255, 0.4);
+      }
+
+      /* =====================================================
+       PROFILE IMAGE
+    ===================================================== */
+
+      .rightSection {
+        display: flex;
+
+=======
+        text-shadow: 0 0 15px rgba(183, 122, 255, 0.3);
+      }
+
+      /* Profile Image */
+
+      .rightSection {
+        display: flex;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        justify-content: center;
+
+        animation: slideRight 1s ease;
+      }
+
+      .rightSection img {
+        width: 340px;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        height: 340px;
+
+        object-fit: cover;
+
+        border-radius: 50%;
+
+        border: 4px solid rgba(170, 107, 228, 0.6);
+
+        padding: 7px;
+
+        background: rgba(255, 255, 255, 0.04);
+
+        box-shadow:
+          0 0 30px rgba(156, 39, 255, 0.25),
+          0 20px 50px rgba(0, 0, 0, 0.4);
+
+        animation: floating 4s ease-in-out infinite;
+
+        transition: 0.4s ease;
+      }
+
+      .rightSection img:hover {
+        transform: scale(1.05);
+
+        box-shadow: 0 0 45px rgba(156, 39, 255, 0.45);
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       DIVIDER
+    ===================================================== */
+=======
+      /* ================= DIVIDER ================= */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      main hr {
+        border: none;
+
+        height: 1px;
+
+<<<<<<< HEAD
+        margin: 20px 8% 40px;
+=======
+        margin: 20px 8% 60px;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        background: linear-gradient(90deg, transparent, #9c97f1, transparent);
+
+        opacity: 0.6;
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       TECHNICAL SKILLS
+    ===================================================== */
+
+      .secondSection {
+        max-width: 1150px;
+
+        margin: auto;
+
+        padding: 60px 25px 100px;
+=======
+      /* ================= SKILLS ================= */
+
+      .secondSection {
+        max-width: 1100px;
+
+        margin: auto;
+
+        padding: 30px 20px 100px;
+
+        min-height: auto !important;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        text-align: center;
+      }
+
+<<<<<<< HEAD
+      /* Heading */
+
+      .secondSection h1 {
+        font-size: 2.5rem;
+
+        font-weight: 700;
+
+        margin-bottom: 55px;
+=======
+      .secondSection h1 {
+        font-size: 2.4rem;
+
+        margin-bottom: 80px;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        background: linear-gradient(90deg, #ffffff, #b77aff, #6c63ff);
+
+        -webkit-background-clip: text;
+<<<<<<< HEAD
+
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* =====================================================
+       SKILL GRID
+    ===================================================== */
+
+      .secondSection .box {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 22px;
+
+        margin: 0;
+      }
+
+      /* =====================================================
+       SKILL CARD
+    ===================================================== */
+
+      .secondSection .vertical {
+        position: relative;
+
+        min-height: 88px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        padding: 20px;
+
+        border-radius: 16px;
+
+        background: linear-gradient(
+          145deg,
+          rgba(30, 25, 75, 0.9),
+          rgba(12, 12, 45, 0.9)
+        );
+
+        border: 1px solid rgba(167, 139, 250, 0.25);
+
+        box-shadow:
+          0 8px 25px rgba(0, 0, 0, 0.3),
+          inset 0 0 20px rgba(124, 58, 237, 0.04);
+
+        overflow: hidden;
+
+        transition:
+          transform 0.35s ease,
+          border-color 0.35s ease,
+          box-shadow 0.35s ease,
+          background 0.35s ease;
+      }
+
+      /* Purple Top Line */
+
+      .secondSection .vertical::before {
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+
+        left: 15%;
+
+        width: 70%;
+
+        height: 2px;
+
+        background: linear-gradient(
+          90deg,
+          transparent,
+          #a66bea,
+          #6c63ff,
+          transparent
+        );
+
+        opacity: 0.8;
+      }
+
+      /* Soft Glow */
+
+      .secondSection .vertical::after {
+        content: "";
+
+        position: absolute;
+
+        width: 120px;
+
+        height: 120px;
+
+        border-radius: 50%;
+
+        background: rgba(139, 92, 246, 0.08);
+
+        filter: blur(30px);
+
+        top: -65px;
+
+        right: -45px;
+
+        transition: 0.4s ease;
+      }
+
+      /* Skill Text */
+
+      .vertical-title {
+        position: relative;
+
+        z-index: 2;
+
+        width: 100%;
+
+        color: #e8e4f5;
+
+        font-size: 0.9rem;
+
+        font-weight: 600;
+
+        letter-spacing: 0.4px;
+
+        text-align: center;
+=======
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Skill Line */
+
+      .secondSection .box {
+        width: 100%;
+        height: 3px;
+
+        margin: 70px 0 100px;
+
+        background: linear-gradient(90deg, #6c63ff, #a66bea, #6c63ff);
+
+        border-radius: 10px;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        position: relative;
+
+        box-shadow: 0 0 15px rgba(108, 99, 255, 0.3);
+      }
+
+      /* Skill Points */
+
+      .secondSection .vertical {
+        width: 15px;
+        height: 15px;
+
+        background: #a66bea;
+
+        border-radius: 50%;
+
+        position: relative;
+
+        margin: -6px 0 0;
+
+        border: 3px solid #000021;
+
+        box-shadow: 0 0 12px rgba(166, 107, 234, 0.8);
+
+        transition: 0.3s ease;
+      }
+
+      .secondSection .vertical:hover {
+        transform: scale(1.5);
+
+        background: #ffffff;
+
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+      }
+
+      /* Skill Name */
+
+      .vertical-title {
+        position: absolute;
+
+        top: 35px;
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        width: 110px;
+
+        font-size: 0.85rem;
+
+        color: #d6d6e5;
+
+        font-weight: 500;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        transition: 0.3s ease;
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       SKILL HOVER
+    ===================================================== */
+
+      .secondSection .vertical:hover {
+        transform: translateY(-7px);
+
+        background: linear-gradient(
+          145deg,
+          rgba(43, 32, 100, 0.95),
+          rgba(18, 15, 58, 0.95)
+        );
+
+        border-color: rgba(183, 122, 255, 0.75);
+
+        box-shadow:
+          0 15px 35px rgba(0, 0, 0, 0.4),
+          0 0 25px rgba(139, 92, 246, 0.2);
+      }
+
+      .secondSection .vertical:hover::after {
+        transform: scale(1.8);
+
+        background: rgba(139, 92, 246, 0.15);
+      }
+
+      .secondSection .vertical:hover .vertical-title {
+        color: white;
+
+        transform: scale(1.04);
+      }
+
+      /* =====================================================
+       FOOTER
+    ===================================================== */
+=======
+      .vertical:hover .vertical-title {
+        color: #b77aff;
+
+        transform: translateX(-50%) translateY(-3px);
+      }
+
+      /* ================= FOOTER ================= */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      footer {
+        min-height: 75px;
+
+        margin: 20px 3% 15px;
+
+        padding: 15px 30px;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        gap: 20px;
+
+<<<<<<< HEAD
+        background: rgba(18, 18, 62, 0.8);
+=======
+        background: rgba(18, 18, 62, 0.75);
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+
+        border-radius: 18px;
+
+        backdrop-filter: blur(15px);
+
+        box-shadow: 0 -10px 35px rgba(0, 0, 0, 0.2);
+      }
+
+      footer p {
+        color: #aaaabd;
+
+        font-size: 13px;
+
+        margin: 0;
+      }
+
+<<<<<<< HEAD
+      /* Social Buttons */
+
+      .social-icons {
+        display: flex;
+
+=======
+      .social-icons {
+        display: flex;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        gap: 12px;
+      }
+
+      .social-icons a {
+        color: #d9c7ff;
+
+        text-decoration: none;
+
+        padding: 7px 15px;
+
+        border: 1px solid rgba(166, 107, 234, 0.3);
+
+        border-radius: 20px;
+
+        font-size: 13px;
+
+        transition: 0.3s ease;
+      }
+
+      .social-icons a:hover {
+        color: white;
+
+        background: linear-gradient(135deg, #6c63ff, #9c27ff);
+
+        border-color: transparent;
+
+        transform: translateY(-3px);
+
+        box-shadow: 0 5px 20px rgba(156, 39, 255, 0.3);
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       ANIMATIONS
+    ===================================================== */
+=======
+      /* ================= ANIMATIONS ================= */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      @keyframes floating {
+        0% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(-12px);
+        }
+
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes slideLeft {
+        from {
+          opacity: 0;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateX(-50px);
+        }
+
+        to {
+          opacity: 1;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateX(0);
+        }
+      }
+
+      @keyframes slideRight {
+        from {
+          opacity: 0;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateX(50px);
+        }
+
+        to {
+          opacity: 1;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          transform: translateX(0);
+        }
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       TABLET
+    ===================================================== */
+
+      @media (max-width: 1000px) {
+        .secondSection .box {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      /* =====================================================
+       MOBILE
+    ===================================================== */
+=======
+      /* ================= TABLET ================= */
+
+      @media (max-width: 900px) {
+        .firstSection {
+          padding: 50px 5%;
+        }
+
+        .leftSection {
+          font-size: 2.2rem;
+        }
+
+        .rightSection img {
+          width: 280px;
+          height: 280px;
+        }
+
+        .secondSection .box {
+          margin-top: 60px;
+        }
+      }
+
+      /* ================= MOBILE ================= */
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      @media (max-width: 768px) {
+        nav {
+          margin: 10px;
+        }
+
+        .firstSection {
+          min-height: auto;
+
+          flex-direction: column;
+
+          text-align: center;
+
+          padding: 70px 20px;
+
+          gap: 50px;
+        }
+
+        .leftSection {
+          font-size: 2rem;
+        }
+
+        .leftSection::after {
+          margin: 20px auto 0;
+        }
+
+        .rightSection img {
+          width: 240px;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          height: 240px;
+        }
+
+        .secondSection {
+<<<<<<< HEAD
+          padding: 55px 20px 80px;
+=======
+          padding-bottom: 80px;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        }
+
+        .secondSection h1 {
+          font-size: 2rem;
+<<<<<<< HEAD
+
+          margin-bottom: 40px;
+        }
+
+        .secondSection .box {
+          grid-template-columns: repeat(2, 1fr);
+
+          gap: 16px;
+        }
+
+        .secondSection .vertical {
+          min-height: 75px;
+
+          padding: 15px;
+        }
+
+        .vertical-title {
+          font-size: 0.82rem;
+=======
+          margin-bottom: 50px;
+        }
+
+        /* Vertical skills become grid */
+
+        .secondSection .box {
+          height: auto;
+
+          display: grid;
+
+          grid-template-columns: repeat(2, 1fr);
+
+          gap: 30px;
+
+          background: none;
+
+          box-shadow: none;
+
+          margin: 0;
+        }
+
+        .secondSection .vertical {
+          width: 100%;
+          height: 65px;
+
+          margin: 0;
+
+          border-radius: 14px;
+
+          background: rgba(255, 255, 255, 0.05);
+
+          border: 1px solid rgba(166, 107, 234, 0.2);
+
+          box-shadow: none;
+
+          display: flex;
+
+          align-items: center;
+
+          justify-content: center;
+        }
+
+        .secondSection .vertical:hover {
+          transform: translateY(-5px) scale(1.02);
+
+          background: rgba(156, 39, 255, 0.12);
+
+          box-shadow: 0 10px 25px rgba(156, 39, 255, 0.15);
+        }
+
+        .vertical-title {
+          position: static;
+
+          transform: none;
+
+          width: auto;
+
+          font-size: 0.8rem;
+        }
+
+        .vertical:hover .vertical-title {
+          transform: none;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        }
+
+        footer {
+          flex-direction: column;
+
+          text-align: center;
+
+          padding: 20px;
+        }
+      }
+
+<<<<<<< HEAD
+      /* =====================================================
+       SMALL MOBILE
+    ===================================================== */
+
+      @media (max-width: 450px) {
+=======
+      /* ================= SMALL MOBILE ================= */
+
+      @media (max-width: 480px) {
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        .leftSection {
+          font-size: 1.6rem;
+        }
+
+        .rightSection img {
+          width: 210px;
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          height: 210px;
+        }
+
+        .secondSection .box {
+          grid-template-columns: 1fr;
+<<<<<<< HEAD
+
+          gap: 14px;
+=======
+        }
+
+        .social-icons {
+          flex-wrap: wrap;
+
+          justify-content: center;
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+<<<<<<< HEAD
+    <!-- =====================================================
+       ⭐ STAR BACKGROUND
+  ===================================================== -->
+
+    <div class="stars"></div>
+
+    <div class="stars stars2"></div>
+
+    <div class="stars stars3"></div>
+
+    <!-- =====================================================
+       NAVBAR
+  ===================================================== -->
+
+=======
+    <!-- =========================
+       NAVBAR
+  ========================== -->
+
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"> Vipin Portfolio </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+<<<<<<< HEAD
+            <span class="navbar-toggler-icon"> </span>
+=======
+            <span class="navbar-toggler-icon"></span>
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html"> Home </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="about.html"> About Me </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="services.html"> Skills </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="project.html"> Projects </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html"> Contact </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+<<<<<<< HEAD
+    <!-- =====================================================
+       MAIN
+  ===================================================== -->
+
+    <main>
+      <!-- =================================================
+         HERO
+    ================================================= -->
+=======
+    <!-- =========================
+       MAIN
+  ========================== -->
+
+    <main>
+      <!-- HERO -->
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      <section class="firstSection">
+        <div class="leftSection">
+          <div>
+            Hi, My name is
+<<<<<<< HEAD
+
+=======
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+            <span class="purple"> Vipin </span>
+          </div>
+
+          <div>and I am a passionate</div>
+
+          <span id="element"></span>
+        </div>
+
+        <div class="rightSection">
+          <img src="p1.png" alt="Vipin Profile Picture" />
+        </div>
+      </section>
+
+      <hr />
+
+<<<<<<< HEAD
+      <!-- =================================================
+         TECHNICAL SKILLS
+    ================================================= -->
+=======
+      <!-- =========================
+         SKILLS
+    ========================== -->
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+      <section class="secondSection">
+        <h1>Technical Skills</h1>
+
+        <div class="box">
+<<<<<<< HEAD
+=======
+          <div class="vertical">
+            <div class="vertical-title">HTML5</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">CSS</div>
+          </div>
+
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          <div class="vertical">
+            <div class="vertical-title">HTML5</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">CSS</div>
+          </div>
+
+<<<<<<< HEAD
+=======
+          <div class="vertical">
+            <div class="vertical-title">AJAX</div>
+          </div>
+
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          <div class="vertical">
+            <div class="vertical-title">JavaScript</div>
+          </div>
+
+<<<<<<< HEAD
+          <div class="vertical">
+            <div class="vertical-title">Bootstrap</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">AJAX</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Core Java</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">JEE</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">SQL</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">MySQL</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">DSA with Java</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Spring</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Spring Boot</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">OOPs</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">DBMS</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Operating Systems</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Git</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">GitHub</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">IntelliJ IDEA</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">Eclipse IDE</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">VS Code</div>
+          </div>
+=======
+          <div class="vertical">
+            <div class="vertical-title">JEE</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">SQL</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">DSA WITH JAVA</div>
+          </div>
+
+          <div class="vertical">
+            <div class="vertical-title">SPRING</div>
+          </div>
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+        </div>
+      </section>
+    </main>
+
+<<<<<<< HEAD
+    <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+=======
+    <!-- =========================
+       FOOTER
+  ========================== -->
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+    <footer>
+      <p>© 2026 Vipin Patel. Building modern web experiences with passion.</p>
+
+      <div class="social-icons">
+<<<<<<< HEAD
+        <a
+          href="https://github.com/vipinpatel123"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a
+          href="https://linkedin.com/in/vipinpatel882004"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+=======
+        <a href="https://github.com/vipinpatel123" target="_blank"> GitHub </a>
+
+        <a href="https://linkedin.com/in/vipinpatel882004" target="_blank">
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          LinkedIn
+        </a>
+      </div>
+    </footer>
+
+<<<<<<< HEAD
+    <!-- =====================================================
+       TYPED.JS
+  ===================================================== -->
+=======
+    <!-- Typed.js -->
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script>
+      var typed = new Typed("#element", {
+        strings: [
+          "Web Developer",
+<<<<<<< HEAD
+
+          "Web Designer",
+
+          "Java Developer",
+
+=======
+          "Web Designer",
+          "Java Developer",
+>>>>>>> 6396b2af853f07ae6b4834eb9d4f1338a5d1939c
+          "Full Stack Developer",
+        ],
+
+        typeSpeed: 50,
+
+        backSpeed: 50,
+
+        backDelay: 1200,
+
+        loop: true,
+      });
+    </script>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
